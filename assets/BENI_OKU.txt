@@ -1,0 +1,1 @@
+Kendi logo (örn: logo.png) ve ürün fotoğraflarınızı (örn: koltuk.jpg) bu klasöre koyup ayarlar.js içinde 'assets/dosyaadi.jpg' olarak çağırabilirsiniz.

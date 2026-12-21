@@ -1,162 +1,449 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f8f3ef">
-  <meta name="description" content="Kendinize zaman ayırın. Cilt bakımı, lazer epilasyon, bölgesel incelme ve güzellik uygulamaları.">
-  <title>Maison Belle | Güzellik & Bakım</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Linea Mobilya | Modern Mobilya İmalat &amp; Proje Çözümleri</title>
+  <meta name="description" content="Modern yaşam alanları, oteller ve kurumsal projeler için özel tasarım mobilya imalatı. Yüksek kalite, CNC hassasiyeti ve ihracat standartlarında üretim." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="assets/site-logo.png" />
 </head>
 <body>
-  <div class="announcement">KENDİNİZE AYIRDIĞINIZ HER AN DEĞERLİDİR <span>✦</span> RANDEVU VE BİLGİ İÇİN BİZE ULAŞIN</div>
+  <!-- Üst Menü -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#anasayfa" class="logo" id="site-logo-header" style="display:inline-flex;align-items:center;gap:8px;"><img src="assets/site-logo.png" alt="L LİNEA MOBİLYA" data-site-logo="true" style="width:40px;height:40px;object-fit:cover;border-radius:50%;vertical-align:middle;margin-right:10px;display:inline-block;" /><span>L LİNEA MOBİLYA</span></a>
 
-  <header class="site-header">
-    <a class="logo" href="#anasayfa" aria-label="Maison Belle ana sayfa">
-      <span class="logo-mark">mb</span>
-      <span class="logo-copy"><strong>MAISON BELLE</strong><small>BEAUTY & CARE</small></span>
-    </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Menüyü aç" aria-expanded="false">☰</button>
-    <nav class="nav" id="mainNav">
-      <a href="#anasayfa">Ana Sayfa</a>
-      <a href="#hakkimizda">Hakkımızda</a>
-      <a href="#hizmetler">Hizmetler</a>
-      <a href="#galeri">Galeri</a>
-      <a href="#iletisim">İletişim</a>
-      <a class="nav-cta" href="#iletisim">Randevu Al <span>↗</span></a>
-    </nav>
+      <nav class="nav" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#anasayfa" class="nav-link active">Anasayfa</a></li>
+          <li><a href="#hakkimizda" class="nav-link">Hakkımızda</a></li>
+          <li><a href="#koleksiyonlar" class="nav-link">Koleksiyonlar</a></li>
+          <li><a href="#surec" class="nav-link">Üretim Süreci</a></li>
+          <li><a href="#iletisim" class="nav-link">İletişim</a></li>
+        </ul>
+        <a href="#iletisim" class="btn btn-primary nav-cta">Teklif Al</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Menüyü aç/kapat" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
   </header>
 
   <main>
+    <!-- Hero Bölümü -->
     <section class="hero" id="anasayfa">
-      <div class="hero-image"></div>
-      <div class="hero-shade"></div>
-      <div class="hero-content">
-        <span class="eyebrow light">GÜZELLİK • BAKIM • İYİ HİSSET</span>
-        <h1>Kendinizin en<br><em>ışıltılı</em> halini keşfedin.</h1>
-        <p>Size özel bakım deneyimleri, özenli dokunuşlar ve kendinize ayıracağınız değerli bir zaman.</p>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <span class="eyebrow">Doğal Ahşap & Endüstriyel Hassasiyet</span>
+        <h1>Zamansız Tasarımlar,<br />Usta İşçilikle <em>Üretildi</em></h1>
+        <p class="hero-subtitle">
+          Konut projeleri, oteller, ofisler ve mağaza zincirleri için modern mobilya imalatı.
+          15.000 m² entegre tesisimizde tasarımdan sevkiyata anahtar teslim çözümler sunuyoruz.
+        </p>
         <div class="hero-actions">
-          <a class="button button-light" href="#iletisim">Randevu Oluştur <span>↗</span></a>
-          <a class="text-link light-link" href="#hizmetler">Hizmetlerimizi Keşfedin <span>↓</span></a>
+          <a href="#koleksiyonlar" class="btn btn-primary">Koleksiyonu İncele</a>
+          <a href="#iletisim" class="btn btn-outline-light">Proje Teklifi Al</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>25+</strong>
+            <span>Yıllık Deneyim</span>
+          </div>
+          <div class="stat-item">
+            <strong>15.000 m²</strong>
+            <span>Üretim Tesisi</span>
+          </div>
+          <div class="stat-item">
+            <strong>40+</strong>
+            <span>Ülkeye İhracat</span>
+          </div>
+          <div class="stat-item">
+            <strong>1.200+</strong>
+            <span>Tamamlanan Proje</span>
+          </div>
         </div>
       </div>
-      <div class="hero-note"><span class="note-line"></span><span>GÜZELLİK BİR HİS MESELESİDİR</span></div>
-      <div class="hero-index">01 <span>/</span> 04</div>
     </section>
 
-    <section class="intro section" id="hakkimizda">
-      <div class="intro-kicker"><span class="tiny-star">✳</span> MAISON BELLE'YE HOŞ GELDİNİZ</div>
-      <div class="intro-main">
-        <h2>Güzelliğiniz, <em>kendinize</em><br>verdiğiniz değerin yansıması.</h2>
-        <div class="intro-copy">
-          <p>Her ziyaretinizde kendinizi özel hissedeceğiniz, konforu ve özeni bir araya getiren bir bakım deneyimi sunuyoruz.</p>
-          <p>İhtiyaçlarınızı dinliyor, size uygun uygulamalar hakkında bilgi veriyor ve kendinize ayırdığınız zamanı güzelleştiriyoruz.</p>
-          <a class="under-link" href="#iletisim">Bizi daha yakından tanıyın <span>↗</span></a>
+    <!-- Hakkımızda / Üretim Gücü -->
+    <section class="section about" id="hakkimizda">
+      <div class="container about-grid">
+        <div class="about-media">
+          <img src="assets/photo-1616486338812-3dadae4b4ace-auto-format-fit-crop-w-1000-q-80.jpg" alt="Modern mobilya üretim ve tasarım örneği" class="about-img-main" id="about-img" style="border-radius:12px" />
+          <div class="about-badge">
+            <strong>ISO 9001</strong>
+            <span>Kalite & Çevre Standartları</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <span class="section-tag">Üretim Gücümüz</span>
+          <h2>Her Detayda Mühendislik ve Estetik</h2>
+          <p>
+            Linea Mobilya olarak, modern mobilya imalatında son teknoloji CNC işleme merkezlerini
+            geleneksel marangozluk ustalığıyla birleştiriyoruz. Fırınlanmış doğal meşe, ceviz kaplama
+            ve E1 sertifikalı çevre dostu paneller kullanarak uzun ömürlü mobilyalar üretiyoruz.
+          </p>
+          <ul class="feature-list">
+            <li>
+              <span class="check-icon">✓</span>
+              <div>
+                <strong>Projeye Özel Ölçü & Tasarım</strong>
+                <p>Mimar ve iç mimarların çizimlerine birebir uygun seri veya butik üretim.</p>
+              </div>
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              <div>
+                <strong>Hızlı ve Planlı Teslimat</strong>
+                <p>Entegre boyahane, döşeme ve paketleme hattı ile zamanında sevkiyat.</p>
+              </div>
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              <div>
+                <strong>İhracat Standartlarında Paketleme</strong>
+                <p>Yurt içi ve yurt dışı taşımaya dayanıklı, montaj kılavuzlu özel koruyucu ambalaj.</p>
+              </div>
+            </li>
+          </ul>
+          <a href="#surec" class="btn btn-dark">Üretim Sürecimizi Gör</a>
         </div>
       </div>
-      <div class="values">
-        <div><span>01</span><strong>Size özel yaklaşım</strong><small>İhtiyaçlarınıza göre planlanan bakım.</small></div>
-        <div><span>02</span><strong>Özenli hizmet</strong><small>Her aşamada konfor ve hijyen odağı.</small></div>
-        <div><span>03</span><strong>Keyifli deneyim</strong><small>Kendinize ayırdığınız değerli zaman.</small></div>
+    </section>
+
+    <!-- Filtrelenebilir Koleksiyonlar -->
+    <section class="section collections" id="koleksiyonlar">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Ürün Gruplarımız</span>
+          <h2>Öne Çıkan İmalat Koleksiyonları</h2>
+          <p>Kategoriye göre filtreleyin, ürün detaylarını ve teknik malzeme özelliklerini inceleyin.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Ürün kategorileri">
+          <button class="filter-btn active" data-filter="all">Tümü</button>
+          <button class="filter-btn" data-filter="oturma">Oturma Grupları</button>
+          <button class="filter-btn" data-filter="yemek">Yemek Odası</button>
+          <button class="filter-btn" data-filter="yatak">Yatak Odası</button>
+          <button class="filter-btn" data-filter="ofis">Ofis & Proje</button>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+          <!-- Kart 1 -->
+          <article class="product-card" data-category="oturma"
+            data-title="Nordic Modüler Köşe Koltuk"
+            data-category-label="Oturma Grupları"
+            data-material="Fırınlanmış gürgen iskelet, 32 DNS HR sünger, leke tutmaz keten kumaş"
+            data-dimensions="320 x 180 x 78 cm (Özel ölçü üretilebilir)"
+            data-leadtime="20 - 25 İş Günü"
+            data-img="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80"
+            data-desc="Geniş oturum alanı ve minimalist ahşap ayaklarıyla modern yaşam alanları için tasarlanmış modüler köşe koltuk takımı.">
+            <div class="product-img-wrap">
+              <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80" alt="Nordic Modüler Köşe Koltuk" loading="lazy" />
+              <span class="product-chip">Oturma</span>
+            </div>
+            <div class="product-info">
+              <h3>Nordic Modüler Köşe Koltuk</h3>
+              <p>Gürgen iskelet · Özel ölçü üretim</p>
+              <button class="btn-link open-modal-btn">Detayları İncele →</button>
+            </div>
+          </article>
+
+          <!-- Kart 2 -->
+          <article class="product-card" data-category="yemek"
+            data-title="Milano Masif Yemek Masası"
+            data-category-label="Yemek Odası"
+            data-material="1. sınıf Amerikan ceviz kaplama, fırçalanmış mat lake, elektrostatik boyalı çelik ayak"
+            data-dimensions="220 x 100 x 75 cm (8-10 kişilik)"
+            data-leadtime="15 - 20 İş Günü"
+            data-img="https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=900&q=80"
+            data-desc="Doğal damar dokusu korunmuş ceviz tablası ve heykelsi ayak geometrisiyle öne çıkan modern yemek masası.">
+            <div class="product-img-wrap">
+              <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=900&q=80" alt="Milano Masif Yemek Masası" loading="lazy" />
+              <span class="product-chip">Yemek Odası</span>
+            </div>
+            <div class="product-info">
+              <h3>Milano Masif Yemek Masası</h3>
+              <p>Amerikan ceviz · Çelik ayak</p>
+              <button class="btn-link open-modal-btn">Detayları İncele →</button>
+            </div>
+          </article>
+
+          <!-- Kart 3 -->
+          <article class="product-card" data-category="yatak"
+            data-title="Aura Minimal Yatak Odası Takımı"
+            data-category-label="Yatak Odası"
+            data-material="MDF üzeri doğal meşe kaplama, yumuşak dokulu kumaş başlık, yavaşlatıcılı ray sistemi"
+            data-dimensions="Yatak: 180 x 200 cm · Komodin: 55 x 42 cm"
+            data-leadtime="25 - 30 İş Günü"
+            data-img="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80"
+            data-desc="Sıcak ahşap tonları ve sade çizgileriyle sakin bir uyku ortamı sunan komple yatak odası seti.">
+            <div class="product-img-wrap">
+              <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80" alt="Aura Minimal Yatak Odası Takımı" loading="lazy" />
+              <span class="product-chip">Yatak Odası</span>
+            </div>
+            <div class="product-info">
+              <h3>Aura Minimal Yatak Odası Takımı</h3>
+              <p>Doğal meşe · Kumaş başlık</p>
+              <button class="btn-link open-modal-btn">Detayları İncele →</button>
+            </div>
+          </article>
+
+          <!-- Kart 4 -->
+          <article class="product-card" data-category="ofis"
+            data-title="Vega Yönetici & Toplantı Grubu"
+            data-category-label="Ofis & Proje"
+            data-material="Çizilmeye dayanıklı mat lake, gizli kablo kanalı, antrasit metal taşıyıcı konstrüksiyon"
+            data-dimensions="260 x 110 x 75 cm (Modüler uzatma seçenekli)"
+            data-leadtime="15 - 20 İş Günü"
+            data-img="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80"
+            data-desc="Kurumsal ofisler ve toplantı salonları için entegre priz ve kablo yönetim sistemine sahip prestijli masa serisi.">
+            <div class="product-img-wrap">
+              <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80" alt="Vega Yönetici & Toplantı Grubu" loading="lazy" />
+              <span class="product-chip">Ofis & Proje</span>
+            </div>
+            <div class="product-info">
+              <h3>Vega Yönetici & Toplantı Grubu</h3>
+              <p>Mat lake · Kablo kanallı tasarım</p>
+              <button class="btn-link open-modal-btn">Detayları İncele →</button>
+            </div>
+          </article>
+
+          <!-- Kart 5 -->
+          <article class="product-card" data-category="oturma"
+            data-title="Siena Tekli Berjer & Puf"
+            data-category-label="Oturma Grupları"
+            data-material="Masif kayın iskelet, bouclé dokulu kumaş, CNC şekillendirilmiş ahşap kolçaklar"
+            data-dimensions="78 x 82 x 74 cm"
+            data-leadtime="12 - 15 İş Günü"
+            data-img="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=900&q=80"
+            data-desc="Otel lobileri, kafeler ve ev yaşam alanları için ergonomi ile şıklığı buluşturan tasarım berjer.">
+            <div class="product-img-wrap">
+              <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=900&q=80" alt="Siena Tekli Berjer & Puf" loading="lazy" />
+              <span class="product-chip">Oturma</span>
+            </div>
+            <div class="product-info">
+              <h3>Siena Tekli Berjer & Puf</h3>
+              <p>Kayın iskelet · Bouclé kumaş</p>
+              <button class="btn-link open-modal-btn">Detayları İncele →</button>
+            </div>
+          </article>
+
+          <!-- Kart 6 -->
+          <article class="product-card" data-category="yemek"
+            data-title="Forma Ahşap Konsol & TV Ünitesi"
+            data-category-label="Yemek Odası"
+            data-material="Flüt (oluklu) doğal meşe kapak, frenli menteşe, metal ayak sistemi"
+            data-dimensions="210 x 45 x 80 cm"
+            data-leadtime="18 - 22 İş Günü"
+            data-img="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=900&q=80"
+            data-desc="Dikey oluklu ahşap yüzey işçiliği ve geniş iç depolama hacmiyle modern yemek ve salon dekorasyonunun tamamlayıcısı.">
+            <div class="product-img-wrap">
+              <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=900&q=80" alt="Forma Ahşap Konsol & TV Ünitesi" loading="lazy" />
+              <span class="product-chip">Yemek Odası</span>
+            </div>
+            <div class="product-info">
+              <h3>Forma Ahşap Konsol & TV Ünitesi</h3>
+              <p>Oluklu meşe · Frenli sistem</p>
+              <button class="btn-link open-modal-btn">Detayları İncele →</button>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="services section" id="hizmetler">
-      <div class="section-heading">
-        <div><span class="eyebrow">SİZİN İÇİN SEÇTİKLERİMİZ</span><h2>Bakım ritüellerimiz</h2></div>
-        <p>İhtiyacınıza uygun hizmeti keşfedin. Uygulama detayları ve size uygun seçenekler için bizimle iletişime geçin.</p>
-      </div>
-      <div class="service-grid">
-        <article class="service-card service-large">
-          <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1100&q=85" alt="Profesyonel cilt bakımı">
-          <div class="service-overlay"><span>01 / CİLT</span><h3>Cilt Bakımı</h3><p>Cildinizin ihtiyaçlarına yönelik bakım seçenekleri.</p><a href="#iletisim">Detaylı bilgi al <b>↗</b></a></div>
-        </article>
-        <article class="service-card">
-          <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=900&q=85" alt="Güzellik ve yüz bakım uygulaması">
-          <div class="service-overlay"><span>02 / EPİLASYON</span><h3>Lazer Epilasyon</h3><p>Kişisel ihtiyaçlarınıza göre bilgilendirme ve uygulama seçenekleri.</p><a href="#iletisim">Detaylı bilgi al <b>↗</b></a></div>
-        </article>
-        <article class="service-card">
-          <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=85" alt="Spa ve vücut bakım ortamı">
-          <div class="service-overlay"><span>03 / VÜCUT</span><h3>Vücut Bakımı</h3><p>Kendinize iyi hissettiren bakım deneyimleri.</p><a href="#iletisim">Detaylı bilgi al <b>↗</b></a></div>
-        </article>
-        <article class="service-card">
-          <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=900&q=85" alt="Rahatlatıcı bakım ve masaj ortamı">
-          <div class="service-overlay"><span>04 / WELLNESS</span><h3>Bakım & Wellness</h3><p>Günlük temponuza küçük ve güzel bir mola.</p><a href="#iletisim">Detaylı bilgi al <b>↗</b></a></div>
-        </article>
-      </div>
-      <p class="service-disclaimer">Hizmet kapsamı, uygunluk ve uygulama detayları ön görüşme sırasında paylaşılır.</p>
-    </section>
+    <!-- Üretim Süreci -->
+    <section class="section process" id="surec">
+      <div class="container">
+        <div class="section-header light">
+          <span class="section-tag">Nasıl Çalışıyoruz?</span>
+          <h2>4 Adımda Tasarımdan Teslimata</h2>
+          <p>Her proje şeffaf planlama, mühendislik onayı ve sıkı kalite kontrol süreçlerinden geçer.</p>
+        </div>
 
-    <section class="quote-band">
-      <div class="quote-symbol">“</div>
-      <p>Kendinize iyi bakmak<br><em>lüks değil, bir ihtiyaçtır.</em></p>
-      <span>MAISON BELLE BEAUTY & CARE</span>
-    </section>
-
-    <section class="gallery section" id="galeri">
-      <div class="section-heading">
-        <div><span class="eyebrow">MEKÂNIMIZDAN KARELER</span><h2>Huzurlu bir mola.</h2></div>
-        <p>Şehrin temposuna kısa bir ara verin. Sizi sıcak, sakin ve özenle hazırlanmış bir ortamda ağırlayalım.</p>
-      </div>
-      <div class="gallery-grid">
-        <img class="gallery-tall" src="https://images.unsplash.com/photo-1560750588-73207b1ef5b8?auto=format&fit=crop&w=900&q=85" alt="Bakım merkezi iç mekânı">
-        <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=900&q=85" alt="Cilt bakım ürünleri">
-        <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=900&q=85" alt="Güzellik ve bakım detayı">
+        <div class="process-grid">
+          <div class="process-card">
+            <span class="step-num">01</span>
+            <h3>Keşif & 3D Projelendirme</h3>
+            <p>İhtiyaçlarınızı ve ölçülerinizi analiz ediyor, malzeme ve renk kartelasıyla 3D modelleme sunuyoruz.</p>
+          </div>
+          <div class="process-card">
+            <span class="step-num">02</span>
+            <h3>Malzeme & CNC Kesim</h3>
+            <p>Seçilen masif, kaplama ve panel malzemeler yüksek hassasiyetli CNC hatlarında milimetrik işleniyor.</p>
+          </div>
+          <div class="process-card">
+            <span class="step-num">03</span>
+            <h3>El İşçiliği & Boyahane</h3>
+            <p>Usta zanaatkârlarımızın birleştirme, zımpara, ipek mat lake veya doğal yağlama işlemleri tamamlanıyor.</p>
+          </div>
+          <div class="process-card">
+            <span class="step-num">04</span>
+            <h3>Kalite Kontrol & Sevkiyat</h3>
+            <p>Son kontrollerden geçen ürünler darbe emici paketlerle yurt içi ve yurt dışı adresinize sevk ediliyor.</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="contact section" id="iletisim">
-      <div class="contact-info">
-        <span class="eyebrow light">BİZE ULAŞIN</span>
-        <h2>Kendinize bir<br><em>iyilik</em> yapın.</h2>
-        <p>Randevu, hizmetlerimiz veya merak ettiğiniz konular için bize mesaj bırakın. En kısa sürede sizinle iletişime geçelim.</p>
-        <div class="contact-detail"><span class="detail-icon">✉</span><div><small>E-POSTA</small><a href="mailto:orhanarslan009@gmail.com">orhanarslan009@gmail.com</a></div></div>
-        <div class="contact-detail"><span class="detail-icon">◷</span><div><small>ÇALIŞMA SAATLERİ</small><strong>Bilgi ve randevu için iletişime geçin</strong></div></div>
-        <div class="contact-decoration">MAISON BELLE <span>✳</span></div>
+    <!-- B2B CTA Banner -->
+    <section class="cta-banner">
+      <div class="container cta-banner-inner">
+        <div>
+          <h2>Mimar, Otel veya Toptan Alıcı mısınız?</h2>
+          <p>Toplu sipariş, bayilik ve özel proje üretimleri için kurumsal fiyat teklifi ve numune seti talep edin.</p>
+        </div>
+        <a href="#iletisim" class="btn btn-primary">Kurumsal Teklif İste</a>
       </div>
+    </section>
 
-      <div class="form-panel">
-        <div class="form-heading"><span>✳</span><div><h3>Size dönüş yapalım</h3><p>Formu doldurun, talebinizi bize iletin.</p></div></div>
-        <form id="contactForm" action="https://script.google.com/macros/s/AKfycbz2fbpq5cpNjhYT0vv2jTQ6-mNbun4Dq9lUnYiSJHSAyBf2_I-0acfxVDBWtZ9hJpq9/exec" method="POST" target="formFrame">
+    <!-- İletişim & Teklif Formu -->
+    <section class="section contact" id="iletisim">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-tag">İletişim</span>
+          <h2>Projenizi Birlikte Hayata Geçirelim</h2>
+          <p>Özel ölçü mobilya üretimi, toptan satış ve proje iş birlikleri için form üzerinden veya doğrudan kanallarımızdan bize ulaşabilirsiniz.</p>
+
+          <div class="info-items">
+            <div class="info-item">
+              <div class="info-icon">📍</div>
+              <div>
+                <strong>Fabrika & Showroom</strong>
+                <span id="contact-address">Organize Sanayi Bölgesi, 12. Cadde No:45, Kayseri / Türkiye</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">📞</div>
+              <div>
+                <strong>Telefon / WhatsApp</strong>
+                <a href="tel:+903520000000" id="contact-phone">+90 (352) 000 00 00</a>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">✉️</div>
+              <div>
+                <strong>E-Posta</strong>
+                <a href="mailto:info@lineamobilya.com" id="contact-email">info@lineamobilya.com</a>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">🕒</div>
+              <div>
+                <strong>Çalışma Saatleri</strong>
+                <span id="contact-hours">Pazartesi – Cumartesi: 08:30 – 18:30</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <h3>Hızlı Teklif Formu</h3>
           <div class="form-row">
-            <div class="field"><label for="name">Adınız Soyadınız *</label><input id="name" name="name" type="text" placeholder="Adınız Soyadınız" maxlength="100" required></div>
-            <div class="field"><label for="phone">Telefon Numaranız *</label><input id="phone" name="phone" type="tel" placeholder="05XX XXX XX XX" maxlength="20" required></div>
+            <div class="form-group">
+              <label for="name">Ad Soyad / Firma *</label>
+              <input type="text" id="name" name="name" placeholder="Örn: Ahmet Yılmaz" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Telefon *</label>
+              <input type="tel" id="phone" name="phone" placeholder="05XX XXX XX XX" required />
+            </div>
           </div>
-          <div class="field"><label for="email">E-posta Adresiniz *</label><input id="email" name="email" type="email" placeholder="ornek@email.com" maxlength="150" required></div>
-          <div class="field"><label for="subject">İlgilendiğiniz Hizmet *</label>
-            <select id="subject" name="subject" required>
-              <option value="">Hizmet seçiniz</option>
-              <option value="Cilt Bakımı">Cilt Bakımı</option>
-              <option value="Lazer Epilasyon">Lazer Epilasyon</option>
-              <option value="Vücut Bakımı">Vücut Bakımı</option>
-              <option value="Bakım & Wellness">Bakım & Wellness</option>
-              <option value="Randevu Talebi">Randevu Talebi</option>
-              <option value="Diğer">Diğer</option>
-            </select>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">E-Posta</label>
+              <input type="email" id="email" name="email" placeholder="ornek@firma.com" />
+            </div>
+            <div class="form-group">
+              <label for="projectType">Talep Türü</label>
+              <select id="projectType" name="projectType">
+                <option value="Özel Ölçü İmalat">Özel Ölçü İmalat</option>
+                <option value="Toptan / Bayilik">Toptan / Bayilik</option>
+                <option value="Otel & Ofis Projesi">Otel & Ofis Projesi</option>
+                <option value="Bireysel Sipariş">Bireysel Sipariş</option>
+              </select>
+            </div>
           </div>
-          <div class="field"><label for="message">Mesajınız *</label><textarea id="message" name="message" rows="4" minlength="5" maxlength="3000" placeholder="Size nasıl yardımcı olabiliriz?" required></textarea></div>
-          <div class="honeypot" aria-hidden="true"><label for="website">Boş bırakın</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
-          <label class="consent"><input type="checkbox" id="consent" required><span>İletişim talebimin yanıtlanması amacıyla bilgilerimin kullanılmasını kabul ediyorum. <a href="#gizlilik">Aydınlatma metni</a></span></label>
-          <button class="button button-dark" type="submit" id="submitBtn"><span id="buttonText">Mesajımı Gönder</span><span>↗</span></button>
-          <div id="formStatus" role="status" aria-live="polite"></div>
+          <div class="form-group">
+            <label for="message">Proje Detayları / Mesajınız *</label>
+            <textarea id="message" name="message" rows="4" placeholder="İlgilendiğiniz ürün grubu, adet ve ölçü bilgilerini yazabilirsiniz..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Teklif Talebini Gönder</button>
+          <p class="form-status" id="form-status" aria-live="polite"></p>
         </form>
-        <iframe name="formFrame" id="formFrame" title="Form gönderim alanı" hidden></iframe>
       </div>
-    </section>
-
-    <section class="mini-privacy" id="gizlilik">
-      <strong>Bilgilendirme:</strong> İletişim formunda paylaştığınız bilgiler, talebinize dönüş yapabilmek amacıyla kullanılacaktır. Formu yayına almadan önce işletmenizin veri sorumlusu bilgileri ve KVKK aydınlatma metniyle bu alanı tamamlayın.
     </section>
   </main>
 
+  <!-- Footer -->
   <footer class="footer">
-    <a class="logo footer-logo" href="#anasayfa"><span class="logo-mark">mb</span><span class="logo-copy"><strong>MAISON BELLE</strong><small>BEAUTY & CARE</small></span></a>
-    <span>© <span id="year"></span> Maison Belle. Tüm hakları saklıdır.</span>
-    <a href="#anasayfa">Yukarı dön ↑</a>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#anasayfa" class="logo light" id="site-logo-footer">
+          <span class="logo-mark">L</span>
+          <span class="logo-text">LİNEA <span>MOBİLYA</span></span>
+        </a>
+        <p>Modern tasarım, yüksek üretim kapasitesi ve ihracat kalitesiyle yaşam alanlarına değer katıyoruz.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Hızlı Menü</h4>
+        <ul>
+          <li><a href="#anasayfa">Anasayfa</a></li>
+          <li><a href="#hakkimizda">Hakkımızda</a></li>
+          <li><a href="#koleksiyonlar">Koleksiyonlar</a></li>
+          <li><a href="#surec">Üretim Süreci</a></li>
+          <li><a href="#iletisim">İletişim</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Ürün Grupları</h4>
+        <ul>
+          <li><a href="#koleksiyonlar">Oturma Grupları</a></li>
+          <li><a href="#koleksiyonlar">Yemek Odası</a></li>
+          <li><a href="#koleksiyonlar">Yatak Odası</a></li>
+          <li><a href="#koleksiyonlar">Ofis & Proje</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© <span id="year"></span> Linea Mobilya İmalat. Tüm hakları saklıdır.</p>
+      </div>
+    </div>
   </footer>
+
+  <!-- Ürün Detay Modalı -->
+  <div class="modal-backdrop" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close" aria-label="Pencereyi kapat">×</button>
+      <div class="modal-grid">
+        <div class="modal-img-wrap">
+          <img id="modal-img" src="" alt="" />
+        </div>
+        <div class="modal-body">
+          <span class="section-tag" id="modal-category"></span>
+          <h3 id="modal-title"></h3>
+          <p id="modal-desc"></p>
+          <div class="spec-list">
+            <div><strong>Malzeme:</strong> <span id="modal-material"></span></div>
+            <div><strong>Ölçüler:</strong> <span id="modal-dimensions"></span></div>
+            <div><strong>Üretim Süresi:</strong> <span id="modal-leadtime"></span></div>
+          </div>
+          <button class="btn btn-primary btn-full" id="modal-quote-btn">Bu Ürün İçin Teklif Al</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="ayarlar.js"></script>
   <script src="script.js"></script>
 <!-- ORAR_TR_FOOTER_START -->
 <footer id="orar-tr-developer-footer" data-orar-tr-footer="true" style="width:100%;margin:40px 0 0 0;padding:20px 16px;background:linear-gradient(135deg,#0b0d12 0%,#151822 100%);border-top:1px solid rgba(229,26,36,0.38);box-sizing:border-box;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#f3f4f6;">
