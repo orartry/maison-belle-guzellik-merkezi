@@ -8,26 +8,15 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     // Logo oluşturucu (Header & Footer)
-    const renderTextLogo = (el) => {
-      if (!el) return;
-      el.innerHTML = `
-        <span class="logo-mark">${ayar.logoHarf || "L"}</span>
-        <span class="logo-text">${ayar.markaAdi || "LİNEA"} <span>${ayar.markaAltYazi || "MOBİLYA"}</span></span>
-      `;
-    };
-
     const renderLogo = (el) => {
       if (!el) return;
-      const url = (ayar.logoResmi || "").trim();
-      if (url !== "") {
-        const widthStyle = ayar.logoGenislik ? `style="width:${ayar.logoGenislik};max-width:180px;"` : "";
-        el.innerHTML = `<img src="${url}" alt="${ayar.markaAdi} ${ayar.markaAltYazi}" class="logo-img" ${widthStyle} />`;
-        const img = el.querySelector("img");
-        if (img) {
-          img.addEventListener("error", () => renderTextLogo(el), { once: true });
-        }
+      if (ayar.logoResmi && ayar.logoResmi.trim() !== "") {
+        el.innerHTML = `<img src="${ayar.logoResmi}" alt="${ayar.markaAdi} ${ayar.markaAltYazi}" class="logo-img" />`;
       } else {
-        renderTextLogo(el);
+        el.innerHTML = `
+          <span class="logo-mark">${ayar.logoHarf || "L"}</span>
+          <span class="logo-text">${ayar.markaAdi || "LİNEA"} <span>${ayar.markaAltYazi || "MOBİLYA"}</span></span>
+        `;
       }
     };
     renderLogo(document.getElementById("site-logo-header"));

@@ -1,10 +1,13 @@
 /**
  * ============================================================
- *  LİNEA MOBİLYA — SİTE AYARLARI (RESİM LİNKİ DESTEKLİ)
+ *  LİNEA MOBİLYA — SİTE AYARLARI (LOGO, RESİM & ÜRÜN YÖNETİMİ)
  * ============================================================
- *  Logo ve tüm görsellere doğrudan dış resim linki (https://...)
- *  veya GitHub'daki dosya yolunu (assets/logo.png) yazabilirsiniz.
- *  Resim linki yüklenemezse logo otomatik metin moduna döner.
+ *  Logo, görsel, iletişim bilgileri ve ürünleri HTML/CSS
+ *  kodlarına dokunmadan doğrudan bu dosyadan değiştirebilirsiniz.
+ *
+ *  Kendi görsellerinizi kullanmak için:
+ *  1) Dosyaları 'assets/' klasörüne atın (örn: assets/logo.png).
+ *  2) Aşağıdaki ilgili alana "assets/logo.png" yazın.
  * ============================================================
  */
 
@@ -12,14 +15,11 @@ const SITE_AYARLARI = {
   // --- MARKA & LOGO ---
   markaAdi: "LİNEA",
   markaAltYazi: "MOBİLYA",
-  logoHarf: "L",
-
-  // Doğrudan resim linki yapıştırın (Örn: "https://i.ibb.co/.../logo.png" veya "assets/logo.png")
-  logoResmi: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=240&q=80",
-  logoGenislik: "130px", // İsteğe bağlı: "auto", "120px", "160px"
+  logoHarf: "L", // Resim logo yoksa görünecek harf
+  logoResmi: "", // Örn: "assets/logo.png" (Boş bırakırsanız yukarıdaki harf + yazı görünür)
   sayfaBasligi: "Linea Mobilya | Modern Mobilya İmalat & Proje Çözümleri",
 
-  // --- ANA GÖRSELLER (Doğrudan resim linki) ---
+  // --- ANA GÖRSELLER ---
   heroArkaPlan: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1800&q=80",
   hakkimizdaGorseli: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=80",
 
@@ -31,6 +31,8 @@ const SITE_AYARLARI = {
   calismaSaatleri: "Pazartesi – Cumartesi: 08:30 – 18:30",
 
   // --- ÜRÜN KOLEKSİYONLARI ---
+  // Yeni ürün eklemek için bir bloğu kopyalayıp virgülle ayırarak yapıştırın.
+  // Kategoriler: "oturma", "yemek", "yatak", "ofis"
   urunler: [
     {
       baslik: "Nordic Modüler Köşe Koltuk",
